@@ -1,2 +1,2 @@
-# e---Clinic
+# e-Clinic
 eClinic Connect
